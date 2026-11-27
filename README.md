@@ -1,5 +1,6 @@
 # commit-rails
 - chercher des offres d'emploi de excel, indeed, hello work,
+- chooisis quelqu'un pour faire lle projet ou sport
 
 POUR CHERCHER UN EMPLOI, Visiter les sites ou les réseaux suivants 👇:
 
